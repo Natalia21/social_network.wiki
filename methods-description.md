@@ -1,4 +1,4 @@
-Method: GET
+Method: GET        
 URL: /users   
 Return: all users
       
